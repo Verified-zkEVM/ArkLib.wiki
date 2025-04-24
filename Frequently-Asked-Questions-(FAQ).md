@@ -1,4 +1,9 @@
+# Caveats
+
 This page is a best-effort attempt at listing common questions people have when trying to use ArkLib. The source of these Q&As are conversations I've had with other people, which are then passed to an AI and re-generated below. I make no guarantees about the correctness of the responses. If you find that some information is not accurate, feel free to contact me (Quang Dao).
+
+_____________
+
 
 **Q: How can I use `ArkLib` in my own Lean project? Is it possible to add it as a Git submodule or use `lake` dependencies?**
 
