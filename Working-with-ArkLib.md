@@ -15,7 +15,3 @@ For example, if we want to specify a reduction where the prover first sends a li
 def pSpec : ProtocolSpec 2 := ![(.P_to_V, List F), (.V_to_P, F)]
 ```
 In the above, `![]` is a Lean macro for generating a vector `Fin n → (Direction × Type)`.
-
-## Q&A
-
-1. 
